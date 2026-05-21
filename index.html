@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>[DEMO] Investment Property Snapshot | Chase Wealth Australia</title>
+<meta name="description" content="A 60-second look at what an investment property would actually cost you each week, and what it could be worth in ten years." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --chase-blue: #2A6DF4;
+  --chase-blue-dark: #1E55D6;
+  --chase-blue-darker: #1840A8;
+  --chase-blue-deep: #0F2D7A;
+  --chase-blue-light: #D6E4FE;
+  --chase-blue-pale: #EEF3FF;
+  --chase-blue-mist: #F5F8FF;
+  --ink: #0F172A;
+  --ink-soft: #334155;
+  --ink-muted: #64748B;
+  --ink-faint: #94A3B8;
+  --line: #E2E8F0;
+  --line-strong: #CBD5E1;
+  --surface: #F8FAFC;
+  --white: #FFFFFF;
+  --teal-bg: #ECFDF5;
+  --teal-text: #065F46;
+  --teal-soft: #047857;
+  --coral-bg: #FFEDD5;
+  --coral-text: #7C2D12;
+  --coral-soft: #9A3412;
+  --amber-bg: #FEF3C7;
+  --amber-text: #78350F;
+  --amber-soft: #92400E;
+  --shadow-sm: 0 1px 2px rgba(15,23,42,0.04);
+  --shadow-md: 0 4px 12px rgba(15,23,42,0.06);
+  --shadow-lg: 0 10px 30px rgba(15,23,42,0.08);
+  --shadow-xl: 0 20px 50px rgba(15,23,42,0.12);
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==================== TOP NAV ==================== */
+.topnav {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+.topnav-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.brand-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--chase-blue);
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.contact-pill {
+  font-size: 14px;
+  color: var(--chase-blue);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1.5px solid var(--chase-blue);
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.contact-pill:hover {
+  background: var(--chase-blue);
+  color: var(--white);
+}
+
+/* ==================== DEMO BANNER ==================== */
+.demo-banner {
+  background: #FEF9C3;
+  border-bottom: 1px solid #FCD34D;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 13px;
+  color: #78350F;
+}
+
+.demo-banner strong { font-weight: 700; }
+
+/* ==================== HERO ==================== */
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, var(--chase-blue-deep) 0%, var(--chase-blue-darker) 50%, var(--chase-blue-dark) 100%);
+  color: var(--white);
+  padding: 72px 20px 90px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.08) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 1;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  background: rgba(255,255,255,0.12);
+  color: var(--white);
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(4px);
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 50px);
+  font-weight: 800;
+  margin: 0 0 18px;
+  line-height: 1.08;
+  letter-spacing: -1.3px;
+}
+
+.hero h1 .accent {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.hero-sub {
+  font-size: clamp(16px, 1.4vw, 18px);
+  color: rgba(255,255,255,0.88);
+  margin: 0 auto 8px;
+  max-width: 640px;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+.hero-promise {
+  margin-top: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.92);
+  font-weight: 500;
+}
+
+.hero-promise svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ==================== PAGE LAYOUT ==================== */
+.page {
+  max-width: 880px;
+  margin: -50px auto 0;
+  padding: 0 20px 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ==================== INPUTS PANEL ==================== */
+.inputs-panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2xl);
+  padding: 32px 32px 28px;
+  margin-bottom: 36px;
+  box-shadow: var(--shadow-xl);
+}
+
+.inputs-panel-head {
+  margin-bottom: 26px;
+}
+
+.inputs-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--chase-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+}
+
+.inputs-step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--chase-blue);
+}
+
+.inputs-panel-head h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  letter-spacing: -0.3px;
+  color: var(--ink);
+}
+
+.inputs-panel-head p {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.equity-row {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line);
+}
+
+.input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field { display: flex; flex-direction: column; gap: 8px; }
+
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.field-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.field-wrap.has-prefix .field-prefix {
+  position: absolute;
+  left: 14px;
+  color: var(--ink-muted);
+  font-weight: 600;
+  font-size: 15px;
+  pointer-events: none;
+}
+
+.field-wrap.has-prefix input { padding-left: 30px; }
+
+.field input, .field select {
+  width: 100%;
+  padding: 13px 14px;
+  font-size: 15px;
+  font-family: inherit;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--white);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  font-variant-numeric: tabular-nums;
+  -moz-appearance: textfield;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.field input::-webkit-outer-spin-button,
+.field input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.field input:focus, .field select:focus {
+  outline: none;
+  border-color: var(--chase-blue);
+  box-shadow: 0 0 0 3px rgba(42,109,244,0.12);
+}
+
+.field select {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5l3 3 3-3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+  cursor: pointer;
+}
+
+.field-hint {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.field-hint strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ==================== DIFFERENTIATOR CALLOUT ==================== */
+.differentiator {
+  background: linear-gradient(135deg, var(--chase-blue-pale) 0%, var(--chase-blue-mist) 100%);
+  border: 1px solid var(--chase-blue-light);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.differentiator-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--chase-blue);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.differentiator-icon svg { width: 20px; height: 20px; }
+
+.differentiator-body { flex: 1; }
+
+.differentiator-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--chase-blue-dark);
+  margin: 0 0 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.differentiator-text {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* ==================== RESULT PANEL ==================== */
+.result-panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-lg);
+}
+
+.result-head {
+  padding: 28px 32px 0;
+}
+
+.result-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--chase-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+}
+
+.result-step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--chase-blue);
+}
+
+.result-head h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  color: var(--ink);
+  letter-spacing: -0.3px;
+}
+
+.result-head p {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 0 0 28px;
+  line-height: 1.55;
+}
+
+.result-headline {
+  padding: 0 32px 32px;
+}
+
+.result-headline-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 8px;
+}
+
+.result-headline-value {
+  font-size: clamp(40px, 6vw, 56px);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1;
+  margin: 0 0 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.result-headline-value.positive { color: var(--teal-soft); }
+.result-headline-value.negative { color: var(--coral-soft); }
+.result-headline-value.neutral { color: var(--ink); }
+
+.result-headline-sub {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.result-headline-sub strong { font-weight: 700; color: var(--ink); }
+
+.result-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.result-split-cell {
+  padding: 22px 32px;
+}
+
+.result-split-cell + .result-split-cell {
+  border-left: 1px solid var(--line);
+}
+
+.result-split-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin: 0 0 6px;
+}
+
+.result-split-value {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0 0 4px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.result-split-value.positive { color: var(--teal-soft); }
+
+.result-split-sub {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ==================== CHART PANEL ==================== */
+.chart-panel {
+  background: linear-gradient(180deg, var(--chase-blue-mist) 0%, var(--chase-blue-pale) 100%);
+  border-radius: var(--radius-2xl);
+  padding: 32px;
+  margin-bottom: 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.chart-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 90% 10%, rgba(42, 109, 244, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.chart-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--chase-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.chart-step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--chase-blue);
+}
+
+.chart-panel h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  color: var(--ink);
+  letter-spacing: -0.3px;
+  position: relative;
+}
+
+.chart-panel-sub {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 0 0 24px;
+  line-height: 1.55;
+  position: relative;
+}
+
+.chart-wrap {
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  padding: 22px 22px 18px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.chart-container {
+  width: 100%;
+  height: 240px;
+  position: relative;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.chart-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 20px;
+  position: relative;
+}
+
+.chart-summary-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(255,255,255,0.6);
+}
+
+.chart-summary-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin: 0 0 6px;
+}
+
+.chart-summary-value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+  margin: 0 0 3px;
+  color: var(--chase-blue-deep);
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-summary-sub {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ==================== CTA ==================== */
+.cta {
+  background: linear-gradient(135deg, var(--chase-blue-deep) 0%, var(--chase-blue-darker) 100%);
+  border-radius: var(--radius-2xl);
+  padding: 44px 32px;
+  text-align: center;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.cta-inner { position: relative; max-width: 540px; margin: 0 auto; }
+
+.cta-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  background: rgba(255,255,255,0.12);
+  color: var(--white);
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.cta h3 {
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 800;
+  margin: 0 0 14px;
+  color: var(--white);
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.cta p {
+  font-size: 15px;
+  margin: 0 0 26px;
+  color: rgba(255,255,255,0.88);
+  line-height: 1.6;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--white);
+  color: var(--chase-blue);
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 30px;
+  border-radius: 999px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.cta-btn svg { width: 16px; height: 16px; }
+
+.cta-foot {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  margin-top: 16px;
+  font-weight: 500;
+}
+
+/* ==================== FOOTER LINKS ==================== */
+.see-more {
+  text-align: center;
+  margin: 32px 0 0;
+}
+
+.see-more a {
+  font-size: 13px;
+  color: var(--chase-blue);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(42,109,244,0.3);
+  padding-bottom: 1px;
+  transition: border-color 0.15s ease;
+}
+
+.see-more a:hover { border-color: var(--chase-blue); }
+
+.disclaimer {
+  font-size: 11px;
+  color: var(--ink-faint);
+  line-height: 1.6;
+  margin: 32px 0 0;
+  padding: 18px 22px;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+}
+
+.disclaimer p { margin: 0 0 8px; }
+.disclaimer p:last-child { margin: 0; }
+.disclaimer strong { color: var(--ink-muted); font-weight: 600; }
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding: 28px 20px;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.footer a { color: var(--chase-blue); text-decoration: none; }
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 680px) {
+  .topnav-inner { padding: 12px 16px; }
+  .brand img { height: 34px; }
+  .brand-name { font-size: 14px; letter-spacing: 0.3px; }
+  .contact-pill { font-size: 13px; padding: 7px 12px; }
+  .hero { padding: 56px 20px 80px; }
+  .page { margin-top: -45px; padding: 0 16px 30px; }
+  .inputs-panel { padding: 24px 20px; border-radius: var(--radius-xl); }
+  .equity-row {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line);
+}
+
+.input-grid { grid-template-columns: 1fr; gap: 14px; }
+  .result-head { padding: 22px 20px 0; }
+  .result-headline { padding: 0 20px 24px; }
+  .result-split-cell { padding: 18px 20px; }
+  .result-split { grid-template-columns: 1fr; }
+  .result-split-cell + .result-split-cell {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+  .chart-panel { padding: 24px 18px; border-radius: var(--radius-xl); }
+  .chart-wrap { padding: 16px 14px 14px; }
+  .chart-container { height: 220px; }
+  .chart-summary { grid-template-columns: 1fr; }
+  .cta { padding: 36px 22px; border-radius: var(--radius-xl); }
+  .differentiator { padding: 14px 16px; }
+  .differentiator-icon { width: 32px; height: 32px; }
+}
+</style>
+<!-- TYPE A v4 — interest now calculated on loan amount (standard property investment calculation, matches user expectations and industry-standard tools). Copy ASIC-defensible across all four weekly-position tiers; forward-looking statements properly qualified. -->
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="https://www.chasewealthaustralia.com" class="brand">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAG8AAAB4CAYAAAD8FqxDAAABCGlDQ1BJQ0MgUHJvZmlsZQAAeJxjYGA8wQAELAYMDLl5JUVB7k4KEZFRCuwPGBiBEAwSk4sLGHADoKpv1yBqL+viUYcLcKakFicD6Q9ArFIEtBxopAiQLZIOYWuA2EkQtg2IXV5SUAJkB4DYRSFBzkB2CpCtkY7ETkJiJxcUgdT3ANk2uTmlyQh3M/Ck5oUGA2kOIJZhKGYIYnBncAL5H6IkfxEDg8VXBgbmCQixpJkMDNtbGRgkbiHEVBYwMPC3MDBsO48QQ4RJQWJRIliIBYiZ0tIYGD4tZ2DgjWRgEL7AwMAVDQsIHG5TALvNnSEfCNMZchhSgSKeDHkMyQx6QJYRgwGDIYMZAKbWPz9HbOBQAAArDUlEQVR42u2deZxV1ZXvf2vtc+69VbcGKJBJVJxBiDHRJOJUICKKClEooh2TtpOOvjZJJ93v9ft8+o9YVNLvdfenO90dEzXBITGTBrojiaIGwaIc4gSiMggYB0REZsGiqu49Z+/1/jjTPufeggKrQF9zPh8o7nS4db5nzWuvDRw9jh5Hj8N/0Efmm7S2cjPm8iQsw7IPdaJJVZ5b1stryw7x/MsATEIHYNBG5r/3LdQqfPS7H/zhHPFfvkUU2kgPmXjr2Esvv/QCZbqk7IOU/R4FQFf5aR06fNIYFT5ODhM9MMnzWkdP6YrXks8oaGjAALF4aQVDWjhfS52bXnx+ZRu90tza7nS0Tfb/e6nN5nYHHZP9hnP+4zPeqNmLTxt37KDJZwACwBiA+vjtBIBI8seY8BzRY/s169/xe0IyOnre+nzVc5jgBurZs3vPznWPXL564RefaW4Vp6ON/P8e8CJwZ3//szLmukelZuTgrs4u76SRoKmfVBBQnwAKKAVORCBCkAiGsd8j4R/AQMLnCJA0qOR1goRSZySQzuR9IuTmXb97957d6yOAh1cC6UiCqz/73z+nTrruYSkMb9Llbk2kVHfZYMwwgymfdMAE6P0CTIMzETgJL7gJPpi8FgKEhBIXvG4MYEAwRkINaoELzwUJXjcIbwgBxBhDuQJ7XTv27lq/dNq6B6999nBKoDpi4M76p/OcU69/GDUjmuB1aWalDABXEXbsZezYa3DScIJSvUlgLxIXS9GBwSVSRrHqNJAQDiXgDMFAQojBZwKeRH65bFS+sZBrGNFSN2RCx4o7z3q7ubXd2dhxr/n/C14IrunT3z/XOe3Li1A7YjC8Lg1iBRCYBAKCq4CdHxC2vq9x0giCWwGwd4nToSqMLnCfwAmC16qCs6UPoXRyrD4JTL5XNlRorHHrR7XUN4x7YsU912w8HADV4QY3+DP/PtE59bpHUDtisHhdGkyKwKHbARARRASuS3h/H2PLLh9jhjNyDocA96MqK8ChEpxUAScROEqDk97ABeeKXhdi0r6nOddY4zSObqk/5sylL945852BBqgOL7gfTsydMucRFEcMklDiCAQhAYEhkgboKMKeLsK7uwxOGEbIuwp+6M+nwCFyKhLdasLXEYEzgd1C5GVWgAvtGmwbVwUc0uAsVcraKxnODyo4xVGzisPOXrLyzqs2DyRAdTglrnBKy6NUHNko5W4DUipRgiHAEFoMEAHAD7oZ7+zQOGGooJBT8LSEAG2vstLGISNxMdTQxlWoytB5CSBKdXAmDS5wXCT83op8Xdacbyw6daNm1x3zyaUr75wxYADVYbFx599+bs3JsxZzcVSDlLsMK4chlPJ10wBRAbCzh7Fpp8boJkJNjuFpioNx6YtXKQm4lFdpq8pIomyVa1BVVWbBSQgcYPb9sqZcQ9GpHTm72HhK+0s/nf1Oc3O7s3Fj/wJUAw1u2Pm3n1tz0tV/4OLIBlPuMsSKbWC9AUQGoFKErhLj7R0Go5oENXmFsh9FOxTFXmlwprqNOzhwVpx3AHDBuQQgZu35mgsNRao7bnZh0BmPr2q/pt8BqgEFd94PJxZOmbWYiyMapLzPEDtsR5cU0MkEANUBIrSBPWXCph0GIwYBtQW2bKAcpHMCQDISVQ2c7A8c4pgyAmckuCGIiLVX1lwYVKvqRs8uDjrzsVeWzdzcnwDVQIEbdeFt5xVOmfUHKo6oN+UuQ8rhmEaFxCUQKQYYPpWVQCb0+IxNOzSGNQLFAqMc28AEHEJVKb3auBAc0uBgkPJWA6eH0uC0CbM2UgEu+sXECABi7Xua8o21XDdyVn7QuKWrl13TbwD7FV5zc7uzsWOyP/KCO84vnHrNI6o4okFKXYZUoCoplrIARPQ4lrKUFApAhFDoLICAYqDsM97eoTGkHqgvUODEUCZzUi2OE8qAo/T7DgTOSJITrQLOlsrAtwkAcr6xThVHzy7UjVuy+olrNqO53cGHBKj6E1xHx2R/5Pk/uqB27OxFqnZ4Y2TjyFaVZNm7EFB1gOE7qjoxADPg68ALbaoDGmoJng5g2KrShBnoqikvK3Mipo/grPDEzuZE3qwNLrLDALPxPY18Y5EbRs+urT9lSecTsz80wH6B19za7nTcO9k/rvlHFxRPb3mIa4c1mnK3IeUwVWRSQ8VIEv57fwBtG8jJM+HbmAEtjE07DRqLQGONgudHTkYfUl6x2suCw37BJc7JgcEFkh58W60DgFQcPTtXf9LSrifnfCiAql8k7t7J/nEX3X5hceysRWxJXAzAMnFRhJBKddkqNP1XGqCVieEYeGC/3tkpqK8RNNYSymEY0VvKK5KyOMDOpLz66lX2FVz0fwuIxfc08oOKVDx+dqHmpKVdTx86QNUvEnfR7RfWj5u1iGuGN+hylyFmrvAiI2ghwECCKCzqZCSwqlNTCTDyQokJEMI7OwXFGmBQLcPXAiErHABSUlaZ8jKB3cqC04ETdCBwxq4PioT2zwYXq3I2vqcpP6iIuhOuqak7bknXU9e+eygA1YcC1xaAazjjmoe5dni9KXcH4QAhBcNWd1UEK3w+q0ItMa0C0M7EIJZcwuZdgpo80FgEfJ+SOM0k9tCWqCTlRdUlrhdwtlcpVcEFt6XJ2Mfgawc2UPKNdagdM8vNj1paeubPDloC1aGBE6ej7UT/uIvnXdg47vMPq+LwugCcYsu3DyXEBlANYCKBBwUwk0qLJJiIsGW3Rt4lDK5llI2EBVfLOcmCM4euKhOJs4q7MSwK4dtJ8rD6AWLRJY384DqqHzM7V3P8Y6VnDk4C1aGBI//Ei+ddOGjszEdUcXidLu8zxMxUVaT6JoFpgBnvVPqWiYk+z8TYulvgKi2D6l3xfREhUDoApw9t46qBSwfuqA4urugTQ5e05JuKKB5/dU3tyY/2PDPnPbQKo6NN+rWSHoObNu/CxlNmPMLF4UXd02WEFEd3WKAyKMl4xMGzXcoJLnT2FwUyFyF63nL7o/NGXiSE4p4TwFJrYsQTh04f6ePYY2rQ01M2ADj5LPYjcagMwEFJDvVA4CTdV2Nne2IP15jQuyUYozWcopKeHVvMtvY5nR0tT4cqa78SyAdn48g/ddq8C5tOnfmIWxxelNI+w4qZSSwPUgLnJAywKZQKip9HHCbEj1MqNHid7HMSwBAwUXze4MsTQALi2AKBicBiDDk5cqlbr39h0ZyuXX+6L1fMsQi8OByoCs5UBye9gcN+wZmKemPk/Zrw8xTZYja+55vcoJHMg48HSNByYMGig5G4U6ffdVHjqTMXcWFonS51GxCzQVKeMSLWHcfpnCPSwa0dW/UugUh9BmLHZmLV5pL2BDFGoPIiutuYbc+1dD5+yUIA7nnf3PBAzfBTryh1lnwBnOopr+q5SjtzkgUHJN1m2iDjnAhE2AJpYjudgNNiuGBgygrvLvvqB09Mvwetwn1p5uU+S9z0uy4afPrMRW5xaJ2Ug5RXIFGRcxFKRhQWkAmlLZLA6KdY77HCCAq+DFlOTCKZEkqggJnC9yV2kCGhX2SElCtkupi2v3Bt5+OXLETL6pyI+H/84WmzOrdsWOzU5B3R8KunvCh+LlG/6ZSXpOK4BLYWVHiVCTjZLzgxZSVbl974wRPT70GzOH3twuYDS9xkf+xldzcPGTtzkVM7tE6Xuw07LofyEKipXgCCbBVKiQolW4X2BhCWCk3ULpAGSOF/xqKFnJxh8lhvfepLe5Ze/F84e7mLBRPKNHcuEXHpudtOn9G97Y3FTjHvaBG/MuVVmTkRS1VWC8CN6a0vNGPjbHCSBoct7V/rbL/qTjSLg46+d57xgVTl2Mvubm4aP+Mht3ZonSn3BNWBUAISQPsBCGOBol5sYBog2bFfDLsKwOicYgROzjB8pbd2/OUHj0//JW5c7mLFOR4AoK3NyC3fYRCXnrvt5BldW19bFkig8fqaOZFqKa+MGagGTkQyzgkAE4HzFLa239jZccVdOHu5ezDgeg0VInDjr/jppCETrlqkaofW6Z5uw6w4UGLRdSXEKcokTxKrycSqSqqi0HsYkc7EVA8jsrlQEaicZjKOv2XZze8/dvk83LjcxbwQXHR0dAhab2E88aTf88LDD9Sedunk3KARJ/hlzxcCH3rKq/dwIOpeq1SVeSPiK2xb9rXO9ukBuBWZ73soTbcxuBl3TW4a+/kHnZohRS90TuJSS5Stjx0FiZO5UU1NqjgxfQsjenNiMhcPBDFGhF1NRI63uf1bO/4w9daq4OyjVRjfZdPYMGHwmDkPLMoNPXliuavbF5DTl5SXMX0DF3Vnp8EZMZwzIlrhvY6bOtunzTtYVdmr2oyck/EzfjZ56LjPP5SrHVLUpW6j2AmcE5bYQeDIh7fUYSRh1ZyYQEQleU82jEg5MdSLDbRUqBiBcrVSyvHfaf/7HX+YeitaxdkvOABoI4NbDO/Zu3r3W4u/Or208+0/cqHG0UZ8O+VlqqhKI1EsWSXlVRUcheAkBJcPwG1/+sbO9mnzDkVVVoXX2irc0TbZ/+Q1P5s87IwrH3Jrh9Saco9hx2HAgCMPMAUw0XOxDUR1G8jZGC4LkGyAsn+AMELK0cpxHG9z+y3bF0/9J7SKg762mbeRwezfqD0bn3j/zYe+MqO04/UXnUKNY4zxKwNwSaW8dC8pL1NV4qJ4UkKJ8xS2PvO1ziVT7jxUVVlp81qFO+ZCztpwWvPQUy5f5BaH1upST5DyQpI0JoTRMAXGmuKSTiKBie0iO6UZSiNlirKHkEoTAVhp5eYc/532f9j68JS5BwUuOtYuELTMV+Xn/mWfs2/7b51jzprm1A0bpcueL0R8SCkvHEBVbn/+a51LJ93VH+BiyWsGGETSNOKzl9U0Da3V5ZLHKspVIvbqAElLIFkSCEsC2XbxIw9TEGRibAmVg8zECIjZV7mc421+8p+2LLr4OyE4fUi//YI5Gi2/UVs23Ldj97K5l5Z3vfUKFWocbYwvUaiw32VillcZ960goypDcDte/MvOJc39Bq7C5jmFuj3QEA6vqO3GMyXprxggZVRoBJAoE6MlVYJDTqVBwMS+k8853rvP/uu7D1709xY4OeQrsGCORst8tfWNX27bs/LfLvF2v7WG8zWOmGD5ZbWUl2RTXlIt5RWpSqOw/fkbOx877+7+BFcZ54lWzCBiSQXBaYcBlRKYAoi0E2PFgRQDTMeB9rmrAzSAUp4q5JzyO0/dvnnhxL9r7g9wGYDvvfTD7XuXz5tS3vXma5SvVUZrbbC/lJfEdjFOEVqqEmIUb//jzZ1LLrqzv8FVDdKjGCuRELICbOkDQMsL5awXyr2n0qqq0DCqZPacvOuW3n3ux5sWXvj1lvmiOvoLXAbgttX/uHXPi/8yxdv11p+Qr1XGaN17yqt3Gwcxirb/8ea9SybfMRDgKuCxneVIeYDZLEffJTDthWI/mZgqqTQIwOQ5+Zzb8+7zd7/9n+f+Vct8UQvmkOlXcBmAu9fcsWnv+rsu9t5/603OJQArVGVFysuIIdeIiKKtT35j75LJd6BZnIEAVyl5jNDZsMorJJUxVp8lMA2QDiqVBhCx5xbybum9F+/dOP9zf9kqwgvmYGDAZQEu/z+b9r5021Rvz8a3katVYkTvNwA3RgzljABKtnR8a+/jl9z2YeO4g89txhc5udjqcAMMQgbPrcm5pXdX/ObN+86+oVWE24IXBg5cBuDeNf/6es/L/36Z3rNxM3IFpY3WUjXlFXqVJEq2dHxr37Kptw6kxFVXmwzLUZH44hIQA4RdFQhVZJ9tIFUmsyns4UwACoQlALdt7f1/uu+caw8rOBtgc7uza80PXu185SeX6r3vbEauRon2dZI5iVRlKHHbnv7mvmVTbx1oidtvVYGyAMN3Kcp6oZQJIw6cialMpcGSQAAgz60puOVt6/9z/c/Hf/GIgIuT2ZN9NLc7nWv/cW3Xhp9ONR9seg+5ojLG6MTG5YwQlGx98lv7lkz+0eGQuP06LCmALOl6W4UTkw3kewGIA6fSQPBytQXX27bhd6/+bOy1ra2CNpqLIwIuC3DlLa/2rPvFVNO5eas4tQpa+4GqhJKtT/31vqUX3/phksyHclRMQFIUgDDxJSOABQgX4VOYVTGZZTwi0ecIIgYMhiEAHAS0HCVqo0wNR4scw5vDwHdqC25p64ZH1txz+hcgYtpoLgFtR362VwhwX8fk1a5yL5WTv7jY1I4aLl4Zsv2Zb+9bOvmHhxtcJTxOCqEhrwRgVLiTpCFo/wADG2hCCRNYAMPzMUfVaPFzxYLT/d6Gx1+5+/SribgkNJc/EuAyAN/vmPxK0amdwmOueVj2bLx135JJPzgS4KqqzSh3zFFMRhkVmnLls4H8wafSAPj5uoLTs/21J7fdPekqEJfklu98tMDZAFuF973wjTW8eNpZ+xZP/H7QY3n4wVXPsFhOBZO1oAOIPUP7w9UyMQFACh2d3gN5EfHdYt4p79r05OYHPj99C23twi3fYbS1fXTHILaRQWsr79mzajdE6EiObKxUm6HUCAUtxpH0BQNjkCrZRI0JlSo0UIcUqseUCg1tIBnj54t5p3vbm8vfXPrtK3bueLUTtxj+WMyvbGszQU3sCDpSWXgOrK4vIQgDFF54hH3+gelL2tIDJyYI2pEBGHs4SAMUY3y3tuB073j9lU2P/t0VO9948AO0/EYdcmnniBxHFlwVb5OtMoxYawRCgCLB8iyhNMDwdYFAS2bhSAYgRHSuWHC6d7y15s3Hvzdt+xsPbEPLfIUFcz5G4D4aB1f1NuNSjli2MFMJiIqkLHFmpHoqDXEqDTA6V5NX5V2b1r/79A+mbl9773stR8H1r8MSJKQTgEl7gySF1ipOTDaVlnJijNb52oIqv7/p9W3P/njK2yv+Y0tLy3y14Ci4/oGngggsQlIBMNUKwdVTaZHTYwMEtM4VC6q8Z+ufdqy8d8prz/7fzUfBDUR6zAZSATBIbYECgGz1FEWhAFkSrEggxphcbUGV9763aeeLv572avt3Nh4FNyA2j+N6HoWtz1mAcQwXJpLtwJ4QAqRIyYrJF1ySzm3rdq/+zZRVS//2jaPg+hnepKzkhYljjlclVwJMEtVIejItgACQd4E93YInX/5gz0uL/vFdIsaCBWvk6GUfyAxLCiBVVaFJjS7MslCSSoMQcjlgZyf4hTUl6a49+XP5acuerK+/pAn4rgE+xvsofGRtnm30LICQXmxgtIonTpUFlYe8C+zYa/DCegNPmFW5S+tBYz9VmvhvS5qaPtMA8FGA/S95Jr2YMQTIqVbzLMAIctBeVcgBW983eH6dwDcExYAQKyp3+Rgy/lM95/5sSWPjmYMCgPPVUQT9qTaBVEdzDBC9A4zSZIUc8N5ug+fWB/0diqMEi4AUOyh3+6Zp3Gf8C+cvGjz4043AtRpoPSqB/RUqxO4/JZmVLMCsFyoQFHLBHMxn1gWL8tkGF3WkMTtU6vZp8Gnn6Qt+9fAQnFof2MCjAPsnVAgLrbQfgGQBhACFPPDWdh/PrROAuAq4sEwEAXMggdR0+nn+zIceBIbWgb53FGC/SB4i9//AAAWEmjzhzS0+nlsXfJCpEhwRhSm3qE5IDkrdPjed0jz46icfgpjaowD7y+aFcRtT7wAhQI0LvLZZ49l1FC/yr5A4q7Abt9EHhVoH5S5fNZ3e3HT12kUfN4At80W1HuGt4ypChTjDArIudhqgCFCTJ6x7x8ez6wGl7PXoNjiBino7Ida5DIgDCZRSl+8MHTdpaMv6hRBT8zEASCJCC+aQbmsjcyQBVoQKUW9lnDnJABQBCnnB6o0entsAOPsBF7c/2M258cSiaGgqO9JT8tzBp00d0bL+dxCTh8yVjyZAoVYRIiKZ9Z1Vt07/9uMzQ4DORwAexxc4Wp8XL80KO8Rq8sArb/p4IQSHFDiyJC6ycUkZKegYQ2q5FxGBmVwplXxnyGlTR35hw0IQuR89gEKtAmojMlf+75fvbhoz4ZtDjj/7vstv+t3Utjbyz75xufsRsXmhfbOmFzEBNTnBi6/7WL6B4Dr2EmaJszEUgqsmcVE7PWxwkZQzHNPT7btDTr1s1LXrHgCR+ugATMBd9ncv/bRpzJlf6dztlcltqDnm9EkLL7vx91NWzDvHaz7MElhRSYcV50XThYiAvEt4YYPGixsA17WG7JOVRrNmXpI16A1kAnsa3h6Rao2LvmEdkZkc6en2c0NPnz76utceCIZqHmmACbhL//blXzQd/8kbujs9T0Ry5Z6yQa6h9pixF/2++S/uv6SjjfzDCbAyPWapyGjNXN4Fnl2nsfJPBDdnT1q3HRxY4UCw/0FQA0zAJfPHbHCJdAZeKDump8fPDz3lyhP+bMMDIOIjBzABN+VvXvl5w3FnXt/V6XnGiBvOGuNSd8mQ21g7evzUBy+7+eELDifAigsSNUhH4HKu4Kk1Gi+9Drg59ArOXq6smCx1GnmuVKEq4yEDmXlkisiRcsnLH3PqjJO+/OZ9ICK0zsXhBZiAu+ibq39Rf+wnvtTTVfKNEdcYgjHJ1jOlnrJx8k2FoSefv+iSG39/2ABWvRhRw1fOESxbpfHKm4JcClyS8oor7DG46D3GApe1cRR3qKXW/IXF3VBSXV0qee6QMS2n3vCn+9FGOHwS2MohOJz/zTW/rh89/vqeTs8zmhwdrooNAHKw3oLAPT1lo/INDcNPu/Dhi29YcOHhAMjVwDEBjgKWvuxjzZtALhdN/8k4J6GNS8CFO9NFcVwUanBW4kxGtabBIZZkcU2p5LlDTm459YbX7gcRtw64BLayyFxpI5LP3rz617Ujz7iup9PztIFrTDA0VYtAi4E2EcRg6ndPd8k4hUH1oyZMfXDSn99//kADTF0EY4KLp1iwZKWPVzcycjn0Cs5OeQXgJFGnceAfWLtsRxpbU9njijzbnmjYSghxTU/JqznmlJaxX177m7Y2ggyYBAbgiIg//bVV84vDx3+h3Ol52hjXhFua2ipTSzAg1RgOV8sS93SXDBcaG0dNuPTh5i/dG6rQdmfA4RXyZBiQR1cYrH+7EhxnwFEFOIrBkTW9yLZxkbQiI3GUCiHsUSAEJrh+T9nLjxg3a+wNa39DRBwAFBoAcM6ZX121oHbUhNk9XZ6njbgGDB2sZgp/2gAlBBhIpBBxqbtknJrBDaM+ceWii75078SOtskDAjAFb+8+v/bRlaA3NkFy+bSqZEXx6Krq4IIG3GipcqWqFAt6FRtHmT/R9IjYVoqrSz1ezYhxs8fdsOp+IuJWAfUPwATc+BtW/mft8AlXlzrLnhHjagGMDoBpA2gt8A2gdQBMYoAECW2gEHG5u6zd2qaG4868clHzV359zkAAZABoW7tAAMKi9nVPbnjtfeMW88oYbWLbo6LEpp3yqlSV0QrXrKqsOhKkqqq0mprIGoaaVO1d01Py6kZNmP2Jr67+ZRuR+fAAWxkhuNO//PJv8yPOmtHdXfKMMa7RQKIuJRzZkczltCXQmEACRYdjHQFV7ippp6Zp8Oixly6++Iv3f7q/ASa/dDiUuu7CRbPKQy6Yb1QtSErEKiSXyZwoRhVwAg5pMMGSMsQxXQocVQdne6eUaTnk4AbynNq8W9q29lcv3Tn++mA2C8zBL/4IwIHIOfn61b8tjhh/pS6XPCbjKqYgxcfBzcsUrhrm8DtQ4HAxExQndlxFjzmcxiui8zV55e3buWvHuo6LF/901svRbjD9Bw9AtMKzcMHvrjPDJ/8KqkbIlIhYURSEE4nVDR2uL0d6ViYTrMD74MBF4KuDS8pKEPi5uoLTs3Xdz1+cN+7PD37wQCuDvmcgJjfmulW/LYyccIX0lDxFcIkB5uAGVaEmCf6EThoHazKIAUUBrECLBD8DgIgBkogu1ORVed+One+tWjql/ZfX9gvAtMfWQT7OXu72PDXzPt7x1JeVlJicgiHREnuVlmPBbOc3q4OjLDhUB2dnaciKAxMpTlbsAgRW5Pg9Jb925Ngvn33Tql8cnAqNweVHX/vqQnfohCu8fSXPiLjRmCpjAk9Sh1548DgcHh6pUBOM29cm8jzDuZvRezXDaIGAVE9XSeeKQ4eMGD/58Ymzbv9Uf6jQSnd7xTkezl7u9nRM/yVt6/iKQlmxUzAELYolmdgeqc3ewAGpFUIJOKqUOCAzIiT5fzijSpO6I4EJjunxvPqRE64/56ZXftY3gInEDW9Zu5CHjL281FXyTBjHRd6jGE5AhDZNdOhZCqCNCQfFhRBNYgdFJIgBReJAXigEWD+sacxnZv9h4vV3TfiwAHv/JUMVWnfxkq/SiPPvInI06RITKwrWJCQBeDVwzFmJC0dhUSW4inlnlJU4SktzKLoqvDlA5OWLObdz8+qfPf/jT/xF7zYwAHeCmMK+WWsW5oaeMQ2lksdKXI5tXFD9UEm1A8QmnJJBwf+pArUZqNJogoaE6jToGHc4jFM5dNxYB/ZToPPFvCp37tzy9sqHpj59/w1rDlWF9h7ohiq08/FL7uZtz36NSStycoZIS7TIpCo4qgKOgouSAscS9Mngw4BDONdFXL/H9xpGT7jhczevvWvBHNIt88FpCQzAjRZT88HV6xZi8BnTyl09vhFyI8lJYrgwg2KlwnQ4MC4KHXSkNkP1aiSQWj8MG/zQC/VNILXGqODcBNWzr6RzdUNGHn/W9MXntvzwE4cqgfvPUqw4x8ONy909SybfZbY+9Q3FUKzymmAk2q/uwM6JPXzOep+EyWqmbDgQz4JJg6MEHJIFoEHigEGiXb+77A8aPe6r539z7R0JQFCQjQnA7ZmxfqFpPH2a39XjiYiTAAvg+LGqC4NwE9k8DuK7aGsZHYKMwIeBejQNUBsKbWAENIoVI4A9Old/zKgTP/2FRz874wdnHArAA3csr5hncONyt7Tggmdrhk3aqwadcDlIaRJDShHtFxzIWjmbUZUIXPDsxk+K0itvOdwvNsrcqFRxNwQvUdpO2HjGrxs64rMjzpg96pH/Nfz3za3ibHxiim7CoIa905cvwuCxU0ypx2eCa8+1TiZmw5qJDWtLVIq3+46aqmCtpErmY1vbocKebA/E9RUBwMS67Ot8fUNj47CTZhbrRz369E+u29bc2u5s7OjP/fNWzDNoFaf7npP+WHvs5XtU/fHTiUkzNBEFv1I8StwKB7LeZEpKrco7IIm0ZfYd4nDZWVpVRlvShNMHOTo/gxlstHjFphGfPXb8tcOW/fMxDw2HFPdOe+FRGTz+Qil1+yB24npH5NVGEDITyYPJGKHmkGiz4eD9HNfQQoiSGXBubRZCJPE2cYGmAMBgXfZ0vr5xUP0xJ85oKB7z8FPzrt/e2irc0Yf98/q+VqCjzaBVnK47j/9j3ahLepzGMZcKEAAMZ4mnvEeuEnz3EsepVLiQqOIDgYMNzi47wSjRxi8OGf65Y0+bMWx18et/xcM+MVl6un2AnGR+D1lbmdoXN2zhjwaaI8kwUTwwoWJPxgSgvVonPGfUEpkKrcK9GrXn63z9oEF1w0696tiTL3riru+fvgUAd3R0yKHbvOzRRj5axdm66MJ/9t596hbHdR1STmgDsd+UF1lxWtY5yYKLJfigwFEELkrfOeXusmkY8+mbx5155qXeB12GQI4IYHQUi4XOhuZgFy6JnAuGMQwxCO1VFPsRNKJ4Lsx1RjYwDA10ONk9rvlZO4JF1QctJggfwvSaFuFyj+/lG4adoI35LBHJ2rVzqf8kLyOB++48YVndCVdqp+G4SyDQhGAbhoNJeREFxdssuHi8/wHAMaXjQ46mCEZQWchoo0cO8uEo4i27khvL7raijJ2KpSjZIBz2Hg/pCESSc9gqFJLZECmZ3RZMQwn3oxARpXKGlXHeW7X4r5feddXtra3Ct99+4GFCh7bEKgT4wY+PXVZ/4tXiNoyaQiKaYTixZRlwWa/Sfq0XcHwAcHaym2GHKbCLwWyEaeRghusK3t0lqcwQMg6K5Ykkjom9YTGyu3RYKjWzyUeikkO1mbopCAItrFzDbNR765d+e9ld029tbm137m07Ufefw9ILwOZWcVbdPrK9YczVjjto1CQR41OyLUPKDtleJcJ2CRuc7ZxUAxePRq5QlRKn3HpLtykKXPqRgxkFV7B5p8Q5WbFgpKVH4rsgdmwyO5GJZTtjp0eyvUDZrVUj0RMh5Rpmrba9uvRvnrpn+g+iXbD7L1TYz7Gxo02aW8V5+faRS+tPmlmTaxx9EcR4RKLYajjaXzgQd5BVAUcV4UAWHNJxICFVybcrG8yAb4ARgwm1eWDTjmTSrmSkKXH901IUOTVkv49MxkERawIUQNbMk0BdMhBu1KjIqO3rl3z7mZ9f8YNo97T+jfP6CvC2UYsbx1zVmGs67nxo4zFEEXMKHCNIO5HVUt87uKSYS5b3mvIqq0zdJQ6EJGl0ssBysNPkiMGMuhpg0/YkZjMSDcxL3Hs7gSixgZRUIh6WakxSSJb4UXbfdxFyXMOk1a7XHv/W87+YfuvZNy53n/m3Yw86PdYvy4o3drRJy3xRT8899tGGE64aWjP4uIki4hGJIrJ28iKyhoOHabAq4UBku7J9nbaUcWbnyxQ4zqTUwkR39B18QxgxWKGhKHh7azjIlcMdt2wzFnawJpzICiUokUCJgvmEdvy3RIMXGCJGyHGMglG7X3/i6yt+Ne1Hza3iHAq4/SemD+FcLfOFF8whfdoXX7yjZtSn/odfKntM2mXiZFPeKLjtJQCPwMVbZ2fqhRE4ZqoSasDaTxaVW77B3lKHUJMDNm7z0bEqASgCKJWobGaCExZfo1ScCmt9UTwaFGWTjjkV1v6IwpogMRhaOJczDmu1781lX3/pvmm3H4qqHCh4KYDjvvTKTwqjPnGjLpU8hnFtFZjkKjPg2NosMQUuaZ8ASZjxTybPJ+q2UuLsCoidb412LK3JA5t2GDz+UpCrVCmAUSjDUGziSkJQLUBSWYgBSjxcSDFbj404Ts44ZFTnxmVfXzP/w4MbCHgAhFrmgxfMIT32iy/8su74c76oSyWPBG46yZyVuARWEA5QVRuXtAxmWu1h7x5mq0ok6ycscMHNEQTPxZxg806Dx1YKPM1QSsJt+pJSDxPBYVsCw5YHMtUBhhJH0MKuaxzWqvuNpd9Y98AVt/UHuAGCl2oVlwl/vvKXxWPP+jO/u+QzixMlmbPgUuvdq3mVVjcZWCz1a3uVlTYuFY5w5d59TMGuhrV5wpbdBo+sMCj5BEchHoyQbn8wIdSgdhfY5qQGGDUSByuitCg3bxT7quuNxd94/fcz+g3cAMJLA/zkX7x8X+3oM78QACQnqyptENQLuMjbtKUJcZHX2qsva+MOAC6SWAOgJgdsfV/j4RcE3R7BVYEXymyrRwazSYDGEijxc4FHbYRdxzjkq563HvvGmw/NuO3sG5e7K+b134YZAwgvBdB86isrFxaPO2um11XyFZOTBUeW/bLde6bMGj+76hB9thdwcazZK7h0K6KEky127NF46DnBvhLBdUKASpKWRCYoNqHUJQDZkjjHLRgmT5XfWvyNtx/pf3AHn5g++HtD2mguWkV45T2fmtX17qoH88W8AxE/2RDKApdxNirBUSxx6XAhDY57BYeUxKX27KPASSl5gmMaGTMmEuprDMp+IHFGU5JoNgJtVPBcWG3XUQ+L1mI4Z4wpq643Bg7cYZC8RALDQeLqMzetWVh37BlXeN0ln4mc2I71kvJC1DJhq0qqDAdg7Qodn6sCXCDJKsqaVOlyQxiw511gT6fB758T7Oki5GIJtJqCGWkJhAi7eeOgrPQ7S25+b/FVdwwUuMMgeYkEEs0lEdEv/GT81d1bX3ukUMw7BPEqwSXtgcQZcGGGplocx1YSuZrEMSUbWSFaU1EFXOQAlTygsY4xcyKjqU5Q9sLdWnTUsxJ2SWsOWh60H2wKpcuq/HYADgMIrt8yLH3MZEsbwLJsmfnaFUN/O2zstROLQ0ecIp72gqarqAgr8UiRlHNyEAG4HQ6kJY7SOdAq4Oxiqa8DL/SkEYx3dgg+6EbshYokyWsyIqQKhlBWevOSv9q5dMaP0SoODjFz8hGEB6AjAEhPPOm988KP/mvE+OvPrW065hTxtUdEKo7jKNmSLe5l6RM42i84VKk87G8TTKIgmV2TA04aCby7U7C3Kwkjgm+nRVTOEDyFLY/f9H77VT9Bszi49wjtnzegR1ubkVu+wyDe9/St583s2fnW47liziUyfloNIuOcZKFZDk8MLim7xIlsGxz3HZytQss+UJMjXHUuY0SToFwObibRWjTlDUxZ6c2P3bSn/cp5h3NTKMKROlpbGd/9nmkafFLDJ7+yeFH98BMv8LpKZWJhe2PgrMQhY+PiDYLtgN9KfsfvY1jDzEOVJ324AtbeHg4DvhY89LzBlu0QtybHkLLiLUtuKj0zc97h3s3ryMEDgpVJ32Uz+MQpjZ+65o7HBh13ymfESybuckVHdVQhzw4yQIVKVFU+CyuBLYdwoUyY8zQaeORF4I2N3chvfeymriMA7sjDAxBtRTNq7JQhE2b+5H86+UFKdImiVgV7nXo0hIeRTOMhMMAmnjLPQPiYw8+a6EkQzIc2FGKAfA6m03ecRQ8sW/n+k3N+hVZx0HZktmH7CBxCH9uvfgQHxzkfjStAAgg1tx689zvpSHzdScCyZUDH2gXy8dp57Ohx9Dh6HD2OHkePo8fR4+hx9Ojr8f8AE5bbA9Cr8WcAAAAASUVORK5CYII=" alt="Chase Wealth Australia logo" />
+      <span class="brand-name">Chase Wealth Australia</span>
+    </a>
+    <a href="https://www.chasewealthaustralia.com/contact-us/" class="contact-pill">Talk to us</a>
+  </div>
+</nav>
+
+<div class="demo-banner">
+  <strong>DEMO PAGE</strong> &mdash; Type A simplified version for first-time investors. The full reality check tool is at <a href="#">/reality-check</a>.
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-eyebrow">60-second snapshot</span>
+    <h1>Could an investment property <span class="accent">actually</span> work for you?</h1>
+    <p class="hero-sub">Four questions, one honest answer. See what an investment property would cost you each week after tax &mdash; and what it could be worth in ten years.</p>
+    <div class="hero-promise">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      No sign-up. No email required. Real numbers.
+    </div>
+  </div>
+</section>
+
+<div class="page">
+
+  <section class="inputs-panel">
+    <div class="inputs-panel-head">
+      <span class="inputs-step"><span class="inputs-step-dot"></span>Step 1 &mdash; your situation</span>
+      <h2>Tell us four things</h2>
+      <p>Defaults are loaded for a typical first investment property. Adjust to match your situation.</p>
+    </div>
+
+    <div class="input-grid">
+      <div class="field">
+        <label for="price">Property purchase price</label>
+        <div class="field-wrap has-prefix">
+          <span class="field-prefix">$</span>
+          <input type="number" id="price" value="800000" step="10000" inputmode="numeric" />
+        </div>
+        <p class="field-hint">A typical first investment property in QLD sits between <strong>$600k and $850k</strong>.</p>
+      </div>
+
+      <div class="field">
+        <label for="deposit">Your deposit (or usable equity)</label>
+        <div class="field-wrap has-prefix">
+          <span class="field-prefix">$</span>
+          <input type="number" id="deposit" value="160000" step="5000" inputmode="numeric" />
+        </div>
+        <p class="field-hint" id="depositHint">20% of the price &mdash; the cleanest level (no Lender's Mortgage Insurance).</p>
+      </div>
+
+      <div class="field">
+        <label for="rent">Weekly rent</label>
+        <div class="field-wrap has-prefix">
+          <span class="field-prefix">$</span>
+          <input type="number" id="rent" value="600" step="10" inputmode="numeric" />
+        </div>
+        <p class="field-hint">A typical rental yield is <strong>4&ndash;5%</strong> of the property's value.</p>
+      </div>
+
+      <div class="field">
+        <label for="incomeBand">Your household income</label>
+        <select id="incomeBand">
+          <option value="0.19">Up to $45,000</option>
+          <option value="0.30">$45,000 &ndash; $135,000</option>
+          <option value="0.37" selected>$135,000 &ndash; $190,000</option>
+          <option value="0.45">$190,000+</option>
+        </select>
+        <p class="field-hint">This sets your tax bracket. The higher your income, the bigger the tax benefit.</p>
+      </div>
+    </div>
+
+    <div class="equity-row">
+      <div class="field">
+        <label for="equityRelease">Equity released from your home (optional)</label>
+        <div class="field-wrap has-prefix">
+          <span class="field-prefix">$</span>
+          <input type="number" id="equityRelease" value="0" step="10000" inputmode="numeric" />
+        </div>
+        <p class="field-hint">If part of your deposit is being funded by topping up your existing home loan, enter that amount here. The interest on this extra borrowing is included in the calculation. Leave at $0 if you&rsquo;re using cash or savings.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="differentiator">
+    <span class="differentiator-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    </span>
+    <div class="differentiator-body">
+      <p class="differentiator-title">A note on the May 2026 budget changes</p>
+      <p class="differentiator-text">Your snapshot is modelled around a <strong>new build</strong>, which keeps full negative gearing and the 50% CGT discount under the 2026 budget. Established properties bought after 12 May 2026 lose those benefits from July 2027. We'll walk you through what fits your situation when you book a call.</p>
+    </div>
+  </div>
+
+  <section class="result-panel">
+    <div class="result-head">
+      <span class="result-step"><span class="result-step-dot"></span>Step 2 &mdash; your weekly position</span>
+      <h2>What it could cost you each week</h2>
+      <p>Year-one rental income, less interest and running costs, plus the tax benefit at your bracket.</p>
+    </div>
+    <div class="result-headline">
+      <p class="result-headline-label">After-tax weekly position</p>
+      <p class="result-headline-value" id="weeklyValue">$0</p>
+      <p class="result-headline-sub" id="weeklySub">Loading your numbers&hellip;</p>
+    </div>
+    <div class="result-split">
+      <div class="result-split-cell">
+        <p class="result-split-label">Annual rent</p>
+        <p class="result-split-value" id="annualRent">$0</p>
+        <p class="result-split-sub" id="annualRentSub">52 weeks of rental income</p>
+      </div>
+      <div class="result-split-cell">
+        <p class="result-split-label">Annual tax benefit</p>
+        <p class="result-split-value positive" id="annualTax">$0</p>
+        <p class="result-split-sub">At your marginal tax rate</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chart-panel">
+    <span class="chart-step"><span class="chart-step-dot"></span>Step 3 &mdash; the long game</span>
+    <h2>Projected value at year 10</h2>
+    <p class="chart-panel-sub">Modelled at the long-term Australian residential growth average of 7.7% per year. This is a reference rate, not a forecast &mdash; actual returns vary materially by location, property type, and market conditions, and past performance is not a reliable indicator of future returns.</p>
+
+    <div class="chart-wrap">
+      <div class="chart-container" id="chartContainer"></div>
+    </div>
+
+    <div class="chart-summary">
+      <div class="chart-summary-card">
+        <p class="chart-summary-label">Property value at year 10</p>
+        <p class="chart-summary-value" id="futureValue">$0</p>
+        <p class="chart-summary-sub" id="futureValueSub">Up from your purchase price today</p>
+      </div>
+      <div class="chart-summary-card">
+        <p class="chart-summary-label">Modelled capital gain</p>
+        <p class="chart-summary-value" id="capitalGain">$0</p>
+        <p class="chart-summary-sub">Before CGT, costs, and rate variations</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-inner">
+      <span class="cta-eyebrow">The next step</span>
+      <h3>Want someone to walk you through it?</h3>
+      <p>No obligation. No sales pitch. A 30-minute call with one of our strategists to talk through how a property like this would fit your situation &mdash; or whether it should at all.</p>
+      <a href="https://www.chasewealthaustralia.com/contact-us/" class="cta-btn">
+        Book a strategy call
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <p class="cta-foot">Family-owned. Brisbane-based. 30+ years in Australian property.</p>
+    </div>
+  </section>
+
+  <div class="see-more">
+    <a href="#">Want the full picture? Run the detailed reality check &rarr;</a>
+  </div>
+
+  <div class="disclaimer">
+    <p><strong>How these numbers are calculated.</strong> Weekly position = (rent &minus; interest at 6.4% on the loan amount &minus; running costs at 20% of rent &minus; first-year building depreciation) with the resulting loss applied at your marginal tax rate. The 10-year value projection applies a 7.7% annual growth rate &mdash; the long-term Australian residential average &mdash; compounded over 10 years, shown before CGT and ongoing holding costs. <strong>This is a reference projection, not a forecast.</strong> Property returns vary materially by location, property type, market cycle, and individual property characteristics. Past performance is not a reliable indicator of future performance. Modelled as a new build with interest-only finance.</p>
+    <p>Past performance is not a reliable indicator of future performance. This calculator provides general information only and does not constitute personal financial, taxation, credit, or investment advice. Chase Wealth Australia recommends you obtain advice from a licensed adviser before making any investment decision.</p>
+  </div>
+
+</div>
+
+<div class="footer">
+  &copy; Chase Wealth Australia &middot; <a href="https://www.chasewealthaustralia.com">chasewealthaustralia.com</a>
+</div>
+
+<script>
+(function() {
+  var $ = function(id) { return document.getElementById(id); };
+  var fmt = function(n) { return '$' + Math.round(n).toLocaleString(); };
+  var fmtSigned = function(n) {
+    return (n >= 0 ? '+$' : '\u2212$') + Math.abs(Math.round(n)).toLocaleString();
+  };
+  var fmtCompact = function(n) {
+    if (Math.abs(n) >= 1000000) return '$' + (n / 1000000).toFixed(n >= 10000000 ? 1 : 2) + 'M';
+    if (Math.abs(n) >= 1000) return '$' + Math.round(n / 1000) + 'k';
+    return '$' + Math.round(n);
+  };
+
+  // Fixed model assumptions (the user doesn't see or set these)
+  var INTEREST_RATE = 0.064;        // current RBA-aligned investor rate
+  var COSTS_RATIO = 0.20;            // running costs as % of annual rent
+  var DEPRECIATION_RATIO = 0.025;    // 2.5% of price (new build, year 1)
+  var GROWTH_RATE = 0.077;           // long-term Australian residential average
+  var HOLD_YEARS = 10;
+
+  function calculate() {
+    var price = +$('price').value || 0;
+    var deposit = +$('deposit').value || 0;
+    var rent = +$('rent').value || 0;
+    var taxRate = +$('incomeBand').value;
+    var equityRelease = +$('equityRelease').value || 0;
+
+    var loan = Math.max(0, price - deposit);
+
+    // Deposit hint - is it a clean 20%, more, or less?
+    var depositPct = price > 0 ? (deposit / price) * 100 : 0;
+    var depositHint = $('depositHint');
+    if (depositPct >= 19.5 && depositPct <= 20.5) {
+      depositHint.innerHTML = "20% of the price &mdash; the cleanest level (no Lender's Mortgage Insurance).";
+    } else if (depositPct < 19.5 && depositPct > 0) {
+      depositHint.innerHTML = "That's <strong>" + depositPct.toFixed(1) + "%</strong> of the price &mdash; below 20% usually triggers Lender's Mortgage Insurance.";
+    } else if (depositPct > 20.5) {
+      depositHint.innerHTML = "That's <strong>" + depositPct.toFixed(1) + "%</strong> &mdash; comfortably above 20%, no LMI needed.";
+    } else {
+      depositHint.innerHTML = "20% of the price &mdash; the cleanest level (no Lender's Mortgage Insurance).";
+    }
+
+    // ============================================================
+    // YEAR-1 ANNUAL CASH FLOW
+    // Standard property investment calculation:
+    //   - Interest on the loan amount (textbook approach,
+    //     matches every other property calculator on the market).
+    //   - Costs at 20% of annual rent (real-world running costs).
+    //   - Depreciation at 2.5% of price (new build, year 1 only).
+    //   - Tax benefit at marginal rate (full negative gearing,
+    //     new build qualifies under 2026 budget changes).
+    // ============================================================
+    var annualRent = rent * 52;
+    var annualInterest = (loan + equityRelease) * INTEREST_RATE;
+    var annualCosts = annualRent * COSTS_RATIO;
+    var annualDepreciation = price * DEPRECIATION_RATIO;
+
+    var preTax = annualRent - annualInterest - annualCosts;
+    var taxableLoss = preTax - annualDepreciation;
+    var taxBenefit = taxableLoss < 0 ? Math.abs(taxableLoss) * taxRate : -taxableLoss * taxRate;
+    var afterTaxAnnual = preTax + taxBenefit;
+    var weekly = afterTaxAnnual / 52;
+
+    // Render weekly headline
+    var weeklyEl = $('weeklyValue');
+    var weeklySubEl = $('weeklySub');
+    weeklyEl.textContent = fmtSigned(weekly);
+    if (weekly >= 0) {
+      weeklyEl.className = 'result-headline-value positive';
+      weeklySubEl.innerHTML = "At your inputs, this property is modelled as cash-positive in year one. Whether that result holds in your situation depends on factors not captured here \u2014 actual rent, vacancy, and rate movements among them. Worth a conversation to pressure-test.";
+    } else if (weekly > -100) {
+      weeklyEl.className = 'result-headline-value neutral';
+      weeklySubEl.innerHTML = "Year-one holding cost works out to <strong>" + fmt(Math.abs(weekly)) + " a week</strong> after tax. The Australian residential market has averaged 7.7% annual growth over the long term \u2014 though past performance is not a reliable indicator of future returns. Whether the trade-off is right for your situation is the conversation we\'d have on a call.";
+    } else if (weekly > -200) {
+      weeklyEl.className = 'result-headline-value neutral';
+      weeklySubEl.innerHTML = "Year-one holding cost works out to <strong>" + fmt(Math.abs(weekly)) + " a week</strong> after tax. Over a 10-year horizon, the long-term Australian residential growth average has been 7.7% per year \u2014 though past performance doesn\'t guarantee future returns. Whether this level of holding cost is appropriate for you depends on your income stability, other goals, and risk tolerance.";
+    } else {
+      weeklyEl.className = 'result-headline-value neutral';
+      weeklySubEl.innerHTML = "Year-one holding cost works out to <strong>" + fmt(Math.abs(weekly)) + " a week</strong> after tax. This is a meaningful ongoing commitment, and your inputs may not reflect the property type or structure best suited to your situation. A call would help work out whether this is the right path \u2014 or whether a different structure makes more sense.";
+    }
+
+    // Split cards
+    $('annualRent').textContent = fmt(annualRent);
+    $('annualRentSub').textContent = '52 weeks \u00D7 $' + rent.toLocaleString() + '/week';
+    $('annualTax').textContent = '+' + fmt(Math.max(0, taxBenefit));
+
+    // ============================================================
+    // 10-YEAR CAPITAL GROWTH
+    // Same 7.7% moderate growth scenario as v6. Type A doesn't show
+    // the holding-cost-over-10-years calculation — that's full
+    // sophistication territory for v6. Here we just show the
+    // capital position (gross, before CGT and holding costs).
+    // ============================================================
+    var futureValue = price * Math.pow(1 + GROWTH_RATE, HOLD_YEARS);
+    var capitalGain = futureValue - price;
+    $('futureValue').textContent = fmt(futureValue);
+    $('futureValueSub').textContent = 'Up from ' + fmt(price) + ' today';
+    $('capitalGain').textContent = fmt(capitalGain);
+
+    // Render the chart
+    renderChart(price);
+  }
+
+  function renderChart(startPrice) {
+    var container = $('chartContainer');
+    if (!container) return;
+    var width = container.clientWidth || 600;
+    var height = container.clientHeight || 240;
+    var padL = 60, padR = 22, padT = 16, padB = 32;
+    var plotW = width - padL - padR;
+    var plotH = height - padT - padB;
+
+    // Build the data points
+    var points = [];
+    for (var y = 0; y <= HOLD_YEARS; y++) {
+      points.push({ year: y, value: startPrice * Math.pow(1 + GROWTH_RATE, y) });
+    }
+
+    var maxVal = points[points.length - 1].value * 1.05;
+    var minVal = 0;
+
+    var xScale = function(year) { return padL + (year / HOLD_YEARS) * plotW; };
+    var yScale = function(val) { return padT + plotH - (val / maxVal) * plotH; };
+
+    var svg = '<svg class="chart-svg" viewBox="0 0 ' + width + ' ' + height + '" preserveAspectRatio="none">';
+
+    // Gradient under the line
+    svg += '<defs><linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">';
+    svg += '<stop offset="0%" stop-color="#2A6DF4" stop-opacity="0.18"/>';
+    svg += '<stop offset="100%" stop-color="#2A6DF4" stop-opacity="0.02"/>';
+    svg += '</linearGradient></defs>';
+
+    // Y axis gridlines + labels
+    var yTicks = 4;
+    for (var i = 0; i <= yTicks; i++) {
+      var v = (maxVal / yTicks) * i;
+      var yy = yScale(v);
+      svg += '<line x1="' + padL + '" y1="' + yy + '" x2="' + (width - padR) + '" y2="' + yy + '" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="' + (i === 0 ? '0' : '3 3') + '"/>';
+      svg += '<text x="' + (padL - 10) + '" y="' + (yy + 4) + '" font-size="11" fill="#94A3B8" text-anchor="end" font-family="Inter, sans-serif" font-weight="500">' + fmtCompact(v) + '</text>';
+    }
+
+    // X axis labels - every 2 years
+    for (var x = 0; x <= HOLD_YEARS; x += 2) {
+      var xpos = xScale(x);
+      svg += '<text x="' + xpos + '" y="' + (height - padB + 22) + '" font-size="11" fill="#94A3B8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="500">' + (x === 0 ? 'Now' : 'Y' + x) + '</text>';
+    }
+
+    // Build area + line paths
+    var linePath = 'M ';
+    var areaPath = 'M ' + xScale(0) + ' ' + (padT + plotH);
+    points.forEach(function(p, i) {
+      var px = xScale(p.year);
+      var py = yScale(p.value);
+      if (i === 0) {
+        linePath += px + ' ' + py;
+        areaPath += ' L ' + px + ' ' + py;
+      } else {
+        linePath += ' L ' + px + ' ' + py;
+        areaPath += ' L ' + px + ' ' + py;
+      }
+    });
+    areaPath += ' L ' + xScale(HOLD_YEARS) + ' ' + (padT + plotH) + ' Z';
+
+    svg += '<path d="' + areaPath + '" fill="url(#areaGrad)"/>';
+    svg += '<path d="' + linePath + '" fill="none" stroke="#2A6DF4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>';
+
+    // Start and end markers
+    var startX = xScale(0), startY = yScale(points[0].value);
+    var endX = xScale(HOLD_YEARS), endY = yScale(points[points.length - 1].value);
+    svg += '<circle cx="' + startX + '" cy="' + startY + '" r="5" fill="#2A6DF4" stroke="white" stroke-width="2.5"/>';
+    svg += '<circle cx="' + endX + '" cy="' + endY + '" r="6" fill="#2A6DF4" stroke="white" stroke-width="2.5"/>';
+
+    // End label
+    var endLabelText = fmtCompact(points[points.length - 1].value);
+    var endLabelX = endX - 8;
+    var endLabelY = endY - 14;
+    svg += '<text x="' + endLabelX + '" y="' + endLabelY + '" font-size="13" font-weight="700" fill="#0F2D7A" text-anchor="end" font-family="Inter, sans-serif">' + endLabelText + '</text>';
+
+    svg += '</svg>';
+    container.innerHTML = svg;
+  }
+
+  // Wire up listeners
+  ['price', 'deposit', 'rent', 'incomeBand', 'equityRelease'].forEach(function(id) {
+    $(id).addEventListener('input', calculate);
+    $(id).addEventListener('change', calculate);
+  });
+
+  // Re-render chart on resize
+  var resizeTimeout;
+  window.addEventListener('resize', function() {
+    clearTimeout(resizeTimeout);
+    resizeTimeout = setTimeout(calculate, 150);
+  });
+
+  calculate();
+})();
+</script>
+</body>
+</html>
